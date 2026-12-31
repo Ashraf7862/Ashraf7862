@@ -1,16 +1,14 @@
-&#x20;\<div align="center">
+ <div align="center">
 
 # Hey there, I'm Ashraf! 👋
 
-\<a href="[https://github.com/Ashraf7862](https://github.com/Ashraf7862)">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Python+Backend+Developer;FastAPI+%7C+PostgreSQL;Exploring+Microservices;Building+and+Learning+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=24\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Python+Backend+Developer;FastAPI+%7C+PostgreSQL;Exploring+Microservices;Building+and+Learning+Every+Day)!" alt="Typing SVG" />
-\</a>
+<a href="https://github.com/Ashraf7862">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Python+Backend+Developer;FastAPI+%7C+PostgreSQL;Exploring+Microservices;Building+and+Learning+Every+Day!" alt="Typing SVG" />
+</a>
 
 **Python Backend Developer | API Enthusiast | Lifelong Learner**
 
-
-
-\</div>
+</div>
 
 ---
 
@@ -29,104 +27,128 @@ I'm a Python backend developer passionate about building scalable APIs, understa
 
 ## 🛠️ Tech Stack & Tools
 
-\<div align="center">
+<div align="center">
 
-### Languages
+**Languages**
 
-\<img src="https://skillicons.dev/icons?i=python,html,css,js" />
+<img src="https://skillicons.dev/icons?i=python,html,css,js" alt="Languages" />
 
-### Backend & Database
+**Backend & Database**
 
-\<img src="[https://skillicons.dev/icons?i=fastapi,postgres,mysql,sqlalchemy](https://skillicons.dev/icons?i=fastapi,postgres,mysql,sqlalchemy)" />
+<img src="https://skillicons.dev/icons?i=fastapi,postgres,mysql" alt="Backend and Database" />
 
-### Tools & Technologies
+**Tools & Technologies**
 
-\<img src="[https://skillicons.dev/icons?i=docker,git,github,vscode,postman,linux](https://skillicons.dev/icons?i=docker,git,github,vscode,postman,linux)" />
+<img src="https://skillicons.dev/icons?i=docker,git,github,vscode,postman,linux" alt="Development Tools" />
 
-\</div>
+</div>
 
 ---
 
 ## 🚀 What I'm Currently Exploring
 
-| Technology        | Focus                           |
-| :---------------- | :------------------------------ |
-| 🐳 Docker         | Containerization and networking |
-| 🌐 API Gateway    | Apache APISIX and routing       |
-| 🔐 TLS / mTLS     | Secure service communication    |
-| ⚡ gRPC            | Microservice communication      |
-| 🏗️ System Design | Scalable backend architecture   |
+| Technology | Focus |
+| :--- | :--- |
+| 🐳 Docker | Containerization and networking |
+| 🌐 API Gateway | Apache APISIX and routing |
+| 🔐 TLS / mTLS | Secure service communication |
+| ⚡ gRPC | Microservice communication |
+| 🏗️ System Design | Scalable backend architecture |
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Ashraf7862&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Ashraf7862\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Stats" />
+<a href="https://github.com/Ashraf7862">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Ashraf7862&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+</a>
+<a href="https://github.com/Ashraf7862">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashraf7862&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</a>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ashraf7862&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Ashraf7862\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
+<br/>
 
-\<br/>
+<a href="https://github.com/Ashraf7862">
+  <img width="70%" src="https://streak-stats.demolab.com?user=Ashraf7862&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</a>
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=Ashraf7862&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Ashraf7862\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />
-
-\</div>
+</div>
 
 ---
 
 ## 📈 My Contribution Journey
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Ashraf7862&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Ashraf7862\&theme=tokyo-night\&hide_border=true)" width="100%" alt="Contribution Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ashraf7862&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Graph" />
 
-\</div>
+</div>
 
 ---
 
 ## 💻 Featured Projects
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/Ashraf7862?tab=repositories](https://github.com/Ashraf7862?tab=repositories)">   \<img src="[https://img.shields.io/badge/Explore-All%20My%20Repositories-36BCF7?style=for-the-badge&logo=github](https://img.shields.io/badge/Explore-All%20My%20Repositories-36BCF7?style=for-the-badge\&logo=github)" /> \</a>
+<a href="https://github.com/kaaa44439-oss/Nanga_naaluperu">
+  <img src="https://img.shields.io/badge/RecallMind-Microservices%20Project-36BCF7?style=for-the-badge&logo=github" alt="RecallMind" />
+</a>
 
-\</div>
+<br/><br/>
 
-Explore my repositories to see my backend projects, Python practice, and development journey.
+<a href="https://github.com/Ashraf7862?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore-All%20Repositories-181717?style=for-the-badge&logo=github" alt="All Repositories" />
+</a>
+
+</div>
 
 ---
 
 ## 🏆 GitHub Achievements
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=Ashraf7862&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8](https://github-profile-trophy.vercel.app/?username=Ashraf7862\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8)" width="100%" alt="GitHub Trophies" />
+<img src="https://github-profile-trophy.vercel.app/?username=Ashraf7862&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" width="100%" alt="GitHub Trophies" />
 
-\</div>
+</div>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/Ashraf7862](https://github.com/Ashraf7862)">   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" /> \</a>
+<a href="https://github.com/Ashraf7862">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" />
+</a>
 
-\<a href="mailto\:ashrafkhanj07\@gmail.com">   \<img src="[https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+<a href="mailto:ashrafkhanj07@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
-\<!-- Add your LinkedIn URL when ready -->
-
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<details>
+<summary>🎯 More About My Learning Journey</summary>
+
+- Learning backend development through hands-on projects.
+- Exploring microservices architecture.
+- Understanding secure communication between services.
+- Improving Python and problem-solving skills.
+- Building projects that help me understand real-world engineering.
+
+</details>
+
+<div align="center">
 
 ### 💙 Thanks for visiting my profile!
 
 **"Always learning. Always building. Always improving."**
 
-\<img src="[https://komarev.com/ghpvc/?username=Ashraf7862&label=Profile%20Views&color=36BCF7&style=flat](https://komarev.com/ghpvc/?username=Ashraf7862\&label=Profile%20Views\&color=36BCF7\&style=flat)" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=Ashraf7862&label=Profile%20Views&color=36BCF7&style=flat" alt="Profile Views" />
 
-\</div>
+</div>
