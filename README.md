@@ -4,9 +4,9 @@
 
 ### Python Backend Developer | API Enthusiast | Lifelong Learner
 
-**Building reliable backend systems and learning how distributed applications work.**
+**Building reliable backend systems and exploring distributed architectures.**
 
-[GitHub](https://github.com/Ashraf7862) · [Repositories](https://github.com/Ashraf7862?tab=repositories)
+[GitHub Profile](https://github.com/Ashraf7862) · [My Repositories](https://github.com/Ashraf7862?tab=repositories)
 
 </div>
 
@@ -33,9 +33,13 @@ I'm a Python backend developer passionate about building scalable APIs, designin
 
 <img src="https://skillicons.dev/icons?i=python,html,css,js" alt="Python, HTML, CSS and JavaScript" />
 
+<br/>
+
 **Backend & Databases**
 
 <img src="https://skillicons.dev/icons?i=fastapi,postgres,mysql" alt="FastAPI, PostgreSQL and MySQL" />
+
+<br/>
 
 **Tools & Technologies**
 
@@ -57,21 +61,27 @@ I'm a Python backend developer passionate about building scalable APIs, designin
 
 ---
 
+## 📈 Contribution Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ashraf7862/Ashraf7862/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ashraf7862/Ashraf7862/output/pacman-contribution-graph.svg">
+  <img alt="Animated GitHub contribution activity" src="https://raw.githubusercontent.com/Ashraf7862/Ashraf7862/output/pacman-contribution-graph.svg" width="100%">
+</picture>
+
+</div>
+
+---
+
 ## 💻 Featured Project
 
 ### [RecallMind](https://github.com/kaaa44439-oss/Nanga_naaluperu)
 
 A microservices-based application focused on backend services and distributed system architecture.
 
-[Explore all my repositories](https://github.com/Ashraf7862?tab=repositories)
-
----
-
-## 📊 GitHub Activity
-
-[View my GitHub contribution activity](https://github.com/Ashraf7862)
-
-[Explore my public repositories](https://github.com/Ashraf7862?tab=repositories)
+[Explore My Repositories](https://github.com/Ashraf7862?tab=repositories)
 
 ---
 
@@ -79,26 +89,15 @@ A microservices-based application focused on backend services and distributed sy
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Ashraf7862-181717?style=for-the-badge&logo=github)](https://github.com/Ashraf7862)
+<a href="https://github.com/Ashraf7862">
+  <img src="https://img.shields.io/badge/GitHub-Ashraf7862-181717?style=for-the-badge&logo=github" alt="GitHub Profile">
+</a>
 
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashrafkhanj07@gmail.com)
+<a href="mailto:ashrafkhanj07@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+</a>
 
-</div>
-
----
-
-<details>
-<summary><strong>🎯 My Learning Journey</strong></summary>
-
-- Building practical backend applications.
-- Exploring microservices architecture and distributed systems.
-- Understanding secure communication between services.
-- Learning API management and container orchestration.
-- Improving problem-solving and software engineering skills.
-
-</details>
-
-<div align="center">
+<br/><br/>
 
 ### 💙 Thanks for visiting my profile!
 
