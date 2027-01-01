@@ -61,6 +61,8 @@ I'm a Python backend developer passionate about building scalable APIs, designin
 
 ---
 
+---
+
 ## 📈 Contribution Activity
 
 <div align="center">
