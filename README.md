@@ -61,8 +61,6 @@ I'm a Python backend developer passionate about building scalable APIs, designin
 
 ---
 
----
-
 ## 📈 Contribution Activity
 
 <div align="center">
@@ -72,6 +70,16 @@ I'm a Python backend developer passionate about building scalable APIs, designin
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ashraf7862/Ashraf7862/output/pacman-contribution-graph.svg">
   <img alt="Animated GitHub contribution activity" src="https://raw.githubusercontent.com/Ashraf7862/Ashraf7862/output/pacman-contribution-graph.svg" width="100%">
 </picture>
+
+</div>
+
+---
+
+## 🔥 GitHub Contribution Statistics
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Ashraf7862&theme=tokyonight&hide_border=true" alt="GitHub contribution statistics" width="75%">
 
 </div>
 
@@ -98,6 +106,5 @@ A microservices-based application focused on backend services and distributed sy
 <a href="mailto:ashrafkhanj07@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
 </a>
-
 
 </div>
