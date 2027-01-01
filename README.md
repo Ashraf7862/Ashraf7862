@@ -97,10 +97,5 @@ A microservices-based application focused on backend services and distributed sy
   <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
 </a>
 
-<br/><br/>
-
-### 💙 Thanks for visiting my profile!
-
-**Always learning. Always building. Always improving.**
 
 </div>
